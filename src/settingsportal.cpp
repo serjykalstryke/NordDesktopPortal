@@ -11,7 +11,7 @@
 #include <map>
 #include <vector>
 
-using namespace cutefish;
+using namespace nord;
 using base::dbus::MethodCall;
 using base::dbus::Variant;
 using base::dbus::VariantMap;

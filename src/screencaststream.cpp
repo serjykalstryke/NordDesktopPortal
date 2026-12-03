@@ -23,7 +23,7 @@
 #include <unistd.h>
 #include <wayland-client-protocol.h>
 
-using namespace cutefish;
+using namespace nord;
 
 struct ScreenCastStream::Buffer {
     ~Buffer()

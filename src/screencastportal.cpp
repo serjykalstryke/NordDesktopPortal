@@ -16,7 +16,7 @@
 #include <cmath>
 #include <vector>
 
-using namespace cutefish;
+using namespace nord;
 using base::dbus::MethodCall;
 using base::dbus::ObjectPath;
 using base::dbus::Variant;
